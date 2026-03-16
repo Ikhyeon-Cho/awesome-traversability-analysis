@@ -131,7 +131,6 @@ Keep updating... Any PRs are welcome! 😃
 
 - [3D Navigation Mesh Generation for Path Planning in Uneven Terrain](https://www.sciencedirect.com/science/article/pii/S2405896316310102), Pütz et al., IAV 2016 | [bibtex](./terrain_traversability_analysis.bib#L552-L562) | [Github](https://github.com/naturerobots/mesh_navigation)
 
-
 </details>
 
 <details open>
