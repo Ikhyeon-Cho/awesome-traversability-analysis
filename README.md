@@ -129,6 +129,8 @@ Keep updating... Any PRs are welcome! 😃
 
 - [Voxblox: Incremental 3D Euclidean Signed Distance Fields for On-Board MAV Planning](https://ieeexplore.ieee.org/abstract/document/8202315), Oleynikova et al., IROS 2017 | [arXiv](https://arxiv.org/abs/1611.03631) | [bibtex](./terrain_traversability_analysis.bib#L81-L88) | [Github](https://github.com/ethz-asl/voxblox)
 
+- [3D Navigation Mesh Generation for Path Planning in Uneven Terrain](https://www.sciencedirect.com/science/article/pii/S2405896316310102), Pütz et al., IAV 2016 | [bibtex](./terrain_traversability_analysis.bib#L552-L562) | [Github](https://github.com/naturerobots/mesh_navigation)
+
 </details>
 
 <details open>
@@ -267,6 +269,8 @@ Keep updating... Any PRs are welcome! 😃
 
 <details open>
 <summary>Traditional Planning & Control </summary>
+
+- [Continuous Shortest Path Vector Field Navigation on 3D Triangular Meshes for Mobile Robots](https://ieeexplore.ieee.org/abstract/document/9560981), Pütz et al., ICRA 2021 | [bibtex](./terrain_traversability_analysis.bib#L564-L571) | [Github](https://github.com/naturerobots/mesh_navigation)
 
 - [Exploration of 3D terrains using potential fields with elevation-based local distortions](https://ieeexplore.ieee.org/abstract/document/9197577), Maffei et al., ICRA 2020 | [bibtex](./terrain_traversability_analysis.bib#L490-L497)
 
